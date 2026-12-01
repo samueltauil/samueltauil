@@ -8,6 +8,7 @@ Today I’m a Senior Solution Engineer at Microsoft, based near Boston. I work w
 
 ## Selected projects & contributions
 
+- **[Skills Hub](https://skillshub.space)**: I built a searchable catalog of GitHub Copilot skills for coding, testing, and delivery. Browse by category, compare skills, and install them in VS Code or the Copilot CLI. [Source code](https://github.com/samueltauil/skills-hub).
 - **[Spec-driven delivery workshop](https://github.com/samueltauil/spec-driven-delivery-workshop)**: Four hands-on exercises take a team from an ambiguous business rule to a tested change using OpenSpec, Gherkin, and GitHub Copilot.
 - **[Copilot Compass](https://github.com/samueltauil/copilot-compass)**: An MCP app for exploring GitHub Copilot usage in VS Code Insiders. Its dashboard shows which editors teams use and how often they accept suggestions in each language.
 - **[Argo Marketing SIG contributor guide](https://github.com/argoproj/argoproj/pull/309)**: I documented how newcomers could get involved, from joining a meeting to reviewing ArgoCon talk proposals.
