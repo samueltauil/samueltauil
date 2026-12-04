@@ -16,11 +16,11 @@ Today I’m a Senior Solution Engineer at Microsoft, based near Boston. I work w
 ## Recent writing
 
 <!-- BLOG-POST-LIST:START -->
+- [I want the repo to try its own onboarding docs](https://samueltauil.github.io/github-copilot/devops/open-source/2026/12/03/testing-onboarding-docs-with-github-copilot-evals.html) - Dec 03, 2026
 - [What do you approve when the diff says binary file not shown?](https://samueltauil.github.io/github-copilot/devops/2026/10/06/simulink-model-drift-pull-request-review-copilot-canvas.html) - Oct 06, 2026
 - [Half a day of length of stay is worth 26 beds](https://samueltauil.github.io/github-copilot/healthcare/open-source/2026/09/15/octave-care-analytics-copilot-canvas-hospital-capacity.html) - Sep 15, 2026
 - [Five models ran one turn, and I wanted to see all five](https://samueltauil.github.io/github-copilot/devops/2026/09/10/hydrafusion-model-routing-grafana-traces.html) - Sep 10, 2026
-- [I stopped asking Copilot to write SSIS XML](https://samueltauil.github.io/github-copilot/devops/2026/08/29/ssis-packages-copilot-managed-object-model.html) - Aug 29, 2026
-- [Well formed is not the same as safe to build](https://samueltauil.github.io/github-copilot/healthcare/2026/08/03/fhir-compliance-skill-copilot-code-review.html) - Aug 03, 2026<!-- BLOG-POST-LIST:END -->
+- [I stopped asking Copilot to write SSIS XML](https://samueltauil.github.io/github-copilot/devops/2026/08/29/ssis-packages-copilot-managed-object-model.html) - Aug 29, 2026<!-- BLOG-POST-LIST:END -->
 
 <details>
 <summary>GitHub activity</summary>
