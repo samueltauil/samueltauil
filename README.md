@@ -25,6 +25,6 @@ Today I’m a Senior Solution Engineer at Microsoft, based near Boston. I work w
 <details>
 <summary>GitHub activity</summary>
 
-![Contribution calendar and most-used languages for samueltauil](https://raw.githubusercontent.com/samueltauil/samueltauil/main/assets/github-stats.svg?v=47501456163-1)
+![Contribution calendar and most-used languages for samueltauil](https://raw.githubusercontent.com/samueltauil/samueltauil/main/assets/github-stats.svg?v=47629074282-1)
 
 </details>
